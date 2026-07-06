@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+</head>
+<style>
+    button:hover {
+        background-color: blue;
+        color: white;
+        font-size: 20px;
+    }
+
+    button#change-color {
+        visibility: hidden;
+    }
+
+    select {
+        width: 200px;
+        font-size: 20px;
+    }
+
+    form {
+        margin-top: 20px;
+    }
+
+    input {
+        padding: 2px;
+    }
+
+    .list-item{
+        color: blue;
+        font-size: 40px;
+    }
+</style>
+
+<body>
+
+    <h1 id="title">To-Do List.</h1>
+
+    <p>Select Color for the background-color to change accordingly.</p>
+
+    <select name="color" id="colors">
+        <option>white</option>
+        <option>yellow</option>
+        <option>pink</option>
+        <option>black</option>
+    </select>
+
+    <form action="" id="nameForm">
+        <input type="text" id="name" placeholder="Enter Your name." />
+        <button type="submit">Submit</button>
+    </form>
+
+    <button id="change-color">Change Color.</button>
+
+
+    <div>
+
+        <input type="text" id="todo-list-input" placeholder="Enter Your List." />
+        <button type="button" id="add-task">Add Task</button>
+
+        <ul id="list">
+
+        </ul>
+
+    </div>
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
